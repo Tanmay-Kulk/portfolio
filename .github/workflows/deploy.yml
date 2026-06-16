@@ -37,8 +37,10 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Custom domain (tanmaykulk.com) serves from the apex, so base path is empty.
-          NEXT_PUBLIC_BASE_PATH: ""
+          # configure-pages computes the correct base path automatically.
+          # When custom domain (tanmaykulk.com) is active it returns "".
+          # When serving from /portfolio/ sub-path it returns "/portfolio".
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.setup_pages.outputs.base_path }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
