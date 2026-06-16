@@ -1,10 +1,10 @@
 "use client";
 
-import { Briefcase, TrendingUp, Layers } from "lucide-react";
+import { Briefcase, Database, Layers } from "lucide-react";
 import { STATS } from "@/lib/content";
 import { HeroVisual } from "./visuals/HeroVisual";
 
-const statIcons = [Briefcase, TrendingUp, Layers];
+const statIcons = [Briefcase, Database, Layers];
 
 export function Hero() {
   const handleScroll = (href: string) => {
@@ -23,18 +23,28 @@ export function Hero() {
           <div className="w-full lg:w-[58%] min-w-0 flex-shrink-0">
             {/* Display headline */}
             <h1
-              className="text-hero-display text-[var(--color-ink)] mb-4"
-              style={{ fontSize: "clamp(2.25rem, 5.5vw, 3.5rem)" }}
+              className="text-[var(--color-ink)] mb-4"
+              style={{
+                fontFamily: "var(--font-display-loaded, var(--font-display))",
+                fontSize: "clamp(2.1rem, 5vw, 3.25rem)",
+                fontWeight: 700,
+                lineHeight: 1.1,
+                letterSpacing: "-0.03em",
+              }}
             >
-              Business Analytics{" "}
-              <span className="text-[var(--color-primary)]">&amp;</span> GTM
-              Strategy
+              I Build With Data.{" "}
+              <span className="text-[var(--color-primary)]">I Think in Systems.</span>
             </h1>
 
             {/* Name */}
             <p
-              className="text-section-heading text-[var(--color-ink)] mb-2"
-              style={{ fontWeight: 600 }}
+              className="text-[var(--color-ink)] mb-2"
+              style={{
+                fontFamily: "var(--font-display-loaded, var(--font-display))",
+                fontSize: "clamp(1.5rem, 3vw, 2rem)",
+                fontWeight: 600,
+                letterSpacing: "-0.02em",
+              }}
             >
               Tanmay Kulkarni
             </p>
@@ -45,12 +55,13 @@ export function Hero() {
             </p>
 
             {/* Tagline */}
-            <p className="text-body-large text-[var(--color-body)] leading-relaxed mb-10 text-left sm:text-justify hyphens-auto">
-              I turn messy datasets and complex user behaviors into clear,
-              revenue-generating strategies.{" "}
-              <em className="not-italic font-semibold text-[var(--color-ink)]">
-                Clarity over complexity, always.
-              </em>
+            <p
+              className="text-[var(--color-body)] leading-relaxed mb-10 text-left sm:text-justify hyphens-auto"
+              style={{ fontSize: "1.0625rem", lineHeight: 1.6 }}
+            >
+              From SQL pipelines to LLM prototypes, I build analytics systems
+              end-to-end, then translate what they find into decisions that move
+              things forward.
             </p>
 
             {/* CTAs */}
@@ -73,7 +84,7 @@ export function Hero() {
                 }}
                 className="btn-secondary"
               >
-                Book a Call
+                Get in Touch!
               </a>
             </div>
           </div>
@@ -111,7 +122,10 @@ export function Hero() {
                 >
                   {stat.label}
                 </p>
-                <p className="text-mono-label text-[var(--color-primary)] mb-3" style={{ fontSize: "0.65rem" }}>
+                <p
+                  className="text-mono-label text-[var(--color-primary)] mb-3"
+                  style={{ fontSize: "0.65rem" }}
+                >
                   {stat.sublabel}
                 </p>
                 <p className="text-caption text-[var(--color-mute)]">

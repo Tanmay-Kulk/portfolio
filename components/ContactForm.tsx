@@ -77,12 +77,13 @@ export function ContactForm() {
           {/* Left copy */}
           <div>
             <h2 className="text-section-heading text-[var(--color-on-dark)] mb-6">
-              Let&apos;s grab a virtual coffee.
+              Got a Role or a Question?
             </h2>
             <p className="text-body-large text-[rgba(255,255,255,0.72)] mb-10 leading-relaxed hyphens-auto text-left sm:text-justify">
-              Whether you want to explore a collaboration, talk about data
-              strategy, GTM, or AI, I&apos;m always open to an interesting
-              conversation. Pick a time that works for you.
+              Not ready for a call? No problem. Drop me a message, whether
+              it&apos;s a role you think I&apos;d be a fit for, a project you
+              want to discuss, or just a question. Happy to have a
+              conversation!
             </p>
 
             {/* Contact details */}

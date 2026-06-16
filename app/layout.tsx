@@ -17,7 +17,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Tanmay Kulkarni — Business Analytics & GTM Strategy",
+  title: "Tanmay Kulkarni | Business Analytics & GTM Strategy",
   description:
     "MS Business Analytics '25, Northeastern University. I turn messy datasets and complex user behaviors into clear, revenue-generating strategies.",
   keywords: [
@@ -40,14 +40,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://tanmaykulk.com",
-    title: "Tanmay Kulkarni — Business Analytics & GTM Strategy",
+    title: "Tanmay Kulkarni | Business Analytics & GTM Strategy",
     description:
       "MS Business Analytics '25, Northeastern. I turn messy datasets and complex user behaviors into clear, revenue-generating strategies.",
     siteName: "Tanmay Kulkarni",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tanmay Kulkarni — Business Analytics & GTM Strategy",
+    title: "Tanmay Kulkarni | Business Analytics & GTM Strategy",
     description:
       "MS Business Analytics '25, Northeastern. Data → Revenue. Clarity over complexity, always.",
   },

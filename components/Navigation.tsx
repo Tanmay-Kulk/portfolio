@@ -37,7 +37,7 @@ export function Navigation() {
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
           className="flex items-baseline gap-0.5 no-underline"
-          aria-label="Tanmay Kulkarni — home"
+          aria-label="Tanmay Kulkarni | home"
         >
           <span
             className="text-[var(--color-ink)]"
